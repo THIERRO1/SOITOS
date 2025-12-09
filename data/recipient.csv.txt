@@ -1,0 +1,5 @@
+"RECIPIENT_ID","FIRST_NAME","LAST_NAME","DATE_OF_BIRTH","GENDER","BLOOD_GROUP","RH_FACTOR","MEDICAL_CONDITION","URGENCY_LEVEL","STATUS","HOSPITAL_ID"
+201,"Eric","Mugisha",15-JUL-00,"M","O+","+","Kidney failure",3,"ACTIVE_WAITING",1
+202,"Claudine","Uwase",30-NOV-95,"F","A-","-","Liver cirrhosis",2,"ACTIVE_WAITING",2
+203,"Patrick","Ndayishimiye",21-APR-99,"M","B+","+","Kidney failure",4,"ACTIVE_WAITING",3
+204,"Diane","Mukeshimana",09-DEC-87,"F","AB-","-","Liver cirrhosis",5,"ACTIVE_WAITING",4

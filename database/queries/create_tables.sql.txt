@@ -1,0 +1,25 @@
+-- Insert Hospitals
+INSERT INTO hospital (hospital_name, location) VALUES ('King Faisal Hospital', 'Kigali');
+INSERT INTO hospital (hospital_name, location) VALUES ('CHUK', 'Kigali');
+INSERT INTO hospital (hospital_name, location) VALUES ('Ruhengeri Hospital', 'Musanze');
+
+-- Insert Recipients
+INSERT INTO recipient (first_name, last_name, blood_group, medical_condition, hospital_id)
+VALUES ('Alice', 'Uwase', 'A+', 'Kidney Failure', 1);
+
+INSERT INTO recipient (first_name, last_name, blood_group, medical_condition, hospital_id)
+VALUES ('Jean', 'Niyonzima', 'O-', 'Liver Disease', 2);
+
+-- Insert Donors
+INSERT INTO donor (first_name, last_name, blood_group, organ_type, hospital_id)
+VALUES ('Eric', 'Habimana', 'A+', 'Kidney', 1);
+
+INSERT INTO donor (first_name, last_name, blood_group, organ_type, hospital_id)
+VALUES ('Claudine', 'Mukamana', 'O-', 'Liver', 2);
+
+-- Insert Organs
+INSERT INTO organ (organ_type, availability, donor_id, recipient_id)
+VALUES ('Kidney', 'Available', 1, NULL);
+
+INSERT INTO organ (organ_type, availability, donor_id, recipient_id)
+VALUES ('Liver', 'Available', 2, NULL);

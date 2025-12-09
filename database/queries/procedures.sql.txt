@@ -1,0 +1,14 @@
+-- Procedure: Assign organ to recipient
+CREATE OR REPLACE PROCEDURE assign_organ (
+    p_organ_id IN NUMBER,
+    p_recipient_id IN NUMBER
+) AS
+BEGIN
+    UPDATE organ
+    SET recipient_id = p_recipient_id,
+        availability = 'Assigned'
+    WHERE organ_id = p_organ_id;
+
+    DBMS_OUTPUT.PUT_LINE('Organ ' || p_organ_id || ' assigned to recipient ' || p_recipient_id);
+END;
+/

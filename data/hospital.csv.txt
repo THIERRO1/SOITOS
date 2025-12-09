@@ -1,0 +1,5 @@
+"HOSPITAL_ID","HOSPITAL_NAME","CITY","COUNTRY","HOSPITAL_LEVEL"
+3,"Rwanda Military Hospital","Kigali","Rwanda","Level 3"
+4,"Gisenyi District Hospital","Rubavu","Rwanda","Level 2"
+1,"Kigali University Hospital","Kigali","Rwanda","Level 3"
+2,"Butare Referral Hospital","Huye","Rwanda","Level 2"

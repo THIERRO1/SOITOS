@@ -1,0 +1,19 @@
+-- Cursor: List all recipients waiting for organs
+DECLARE
+    CURSOR cur_recipients IS
+        SELECT recipient_id, first_name, last_name, medical_condition
+        FROM recipient;
+    v_id recipient.recipient_id%TYPE;
+    v_fname recipient.first_name%TYPE;
+    v_lname recipient.last_name%TYPE;
+    v_condition recipient.medical_condition%TYPE;
+BEGIN
+    OPEN cur_recipients;
+    LOOP
+        FETCH cur_recipients INTO v_id, v_fname, v_lname, v_condition;
+        EXIT WHEN cur_recipients%NOTFOUND;
+        DBMS_OUTPUT.PUT_LINE('Recipient ' || v_id || ': ' || v_fname || ' ' || v_lname || ' - ' || v_condition);
+    END LOOP;
+    CLOSE cur_recipients;
+END;
+/

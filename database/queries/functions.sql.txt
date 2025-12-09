@@ -1,0 +1,15 @@
+-- Function: Count available organs by type
+CREATE OR REPLACE FUNCTION count_available_organs (
+    p_organ_type IN VARCHAR2
+) RETURN NUMBER
+IS
+    v_count NUMBER;
+BEGIN
+    SELECT COUNT(*) INTO v_count
+    FROM organ
+    WHERE organ_type = p_organ_type
+      AND availability = 'Available';
+
+    RETURN v_count;
+END;
+/

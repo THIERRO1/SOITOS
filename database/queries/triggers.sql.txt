@@ -1,0 +1,16 @@
+-- Trigger: Ensure blood group compatibility before assigning organ
+CREATE OR REPLACE TRIGGER trg_check_blood_group
+BEFORE UPDATE OF recipient_id ON organ
+FOR EACH ROW
+DECLARE
+    donor_bg VARCHAR2(5);
+    recipient_bg VARCHAR2(5);
+BEGIN
+    SELECT blood_group INTO donor_bg FROM donor WHERE donor_id = :NEW.donor_id;
+    SELECT blood_group INTO recipient_bg FROM recipient WHERE recipient_id = :NEW.recipient_id;
+
+    IF donor_bg != recipient_bg THEN
+        RAISE_APPLICATION_ERROR(-20001, 'Blood group mismatch between donor and recipient!');
+    END IF;
+END;
+/

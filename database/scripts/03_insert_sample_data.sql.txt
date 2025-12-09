@@ -1,0 +1,328 @@
+
+Error starting at line : 5 in command -
+INSERT INTO HOSPITAL VALUES (1, 'Kigali University Hospital', 'Kigali', 'Rwanda', 'Level 3')
+Error report -
+ORA-00001: unique constraint (SOITOS_ADMIN.SYS_C008221) violated
+
+https://docs.oracle.com/error-help/db/ora-00001/
+
+More Details :
+https://docs.oracle.com/error-help/db/ora-00001/
+
+Error starting at line : 6 in command -
+INSERT INTO HOSPITAL VALUES (2, 'Butare Referral Hospital', 'Huye', 'Rwanda', 'Level 2')
+Error report -
+ORA-00001: unique constraint (SOITOS_ADMIN.SYS_C008221) violated
+
+https://docs.oracle.com/error-help/db/ora-00001/
+
+More Details :
+https://docs.oracle.com/error-help/db/ora-00001/
+
+Error starting at line : 9 in command -
+INSERT INTO DONOR VALUES (101, 'Alice', 'Mukamana', TO_DATE('1990-05-12','YYYY-MM-DD'), 'F', 'O+', '+', '0788123456', 'ACTIVE', 1)
+Error report -
+ORA-00001: unique constraint (SOITOS_ADMIN.SYS_C008227) violated
+
+https://docs.oracle.com/error-help/db/ora-00001/
+
+More Details :
+https://docs.oracle.com/error-help/db/ora-00001/
+
+Error starting at line : 10 in command -
+INSERT INTO DONOR VALUES (102, 'John', 'Nkurunziza', TO_DATE('1985-03-22','YYYY-MM-DD'), 'M', 'A-', '-', '0788567890', 'ACTIVE', 2)
+Error report -
+ORA-00001: unique constraint (SOITOS_ADMIN.SYS_C008227) violated
+
+https://docs.oracle.com/error-help/db/ora-00001/
+
+More Details :
+https://docs.oracle.com/error-help/db/ora-00001/
+
+Error starting at line : 13 in command -
+INSERT INTO RECIPIENT VALUES (201, 'Eric', 'Mugisha', TO_DATE('2000-07-15','YYYY-MM-DD'), 'M', 'O+', '+', 'Kidney failure', 3, 'ACTIVE_WAITING', 1)
+Error report -
+ORA-00001: unique constraint (SOITOS_ADMIN.SYS_C008250) violated
+
+https://docs.oracle.com/error-help/db/ora-00001/
+
+More Details :
+https://docs.oracle.com/error-help/db/ora-00001/
+
+Error starting at line : 14 in command -
+INSERT INTO RECIPIENT VALUES (202, 'Claudine', 'Uwase', TO_DATE('1995-11-30','YYYY-MM-DD'), 'F', 'A-', '-', 'Liver cirrhosis', 2, 'ACTIVE_WAITING', 2)
+Error report -
+ORA-00001: unique constraint (SOITOS_ADMIN.SYS_C008250) violated
+
+https://docs.oracle.com/error-help/db/ora-00001/
+
+More Details :
+https://docs.oracle.com/error-help/db/ora-00001/
+
+Error starting at line : 17 in command -
+INSERT INTO ORGAN VALUES (301, 'Kidney', 101, TO_DATE('2025-12-01','YYYY-MM-DD'), 'AVAILABLE')
+Error report -
+ORA-00001: unique constraint (SOITOS_ADMIN.SYS_C008237) violated
+
+https://docs.oracle.com/error-help/db/ora-00001/
+
+More Details :
+https://docs.oracle.com/error-help/db/ora-00001/
+
+Error starting at line : 18 in command -
+INSERT INTO ORGAN VALUES (302, 'Liver', 102, TO_DATE('2025-12-02','YYYY-MM-DD'), 'AVAILABLE')
+Error report -
+ORA-00001: unique constraint (SOITOS_ADMIN.SYS_C008237) violated
+
+https://docs.oracle.com/error-help/db/ora-00001/
+
+More Details :
+https://docs.oracle.com/error-help/db/ora-00001/
+
+Error starting at line : 21 in command -
+INSERT INTO MATCH_REQUEST VALUES (401, 201, 301, 'Kidney', TO_DATE('2025-12-03','YYYY-MM-DD'), 3, 'PENDING')
+Error at Command Line : 21 Column : 13
+Error report -
+SQL Error: ORA-00913: too many values
+
+https://docs.oracle.com/error-help/db/ora-00913/00913. 00000 -  "too many values"
+*Cause:    The SQL statement requires two sets of values equal in
+           number. This error occurs when the second set contains more
+           items than the first set. For example, the subquery in a WHERE
+           or HAVING clause may return too many columns, or a VALUES or
+           SELECT clause may return more columns than are listed in the
+           INSERT.
+*Action:   Check the number of items in each set and change the
+           SQL statement to make them equal.
+
+More Details :
+https://docs.oracle.com/error-help/db/ora-00913/
+
+Error starting at line : 22 in command -
+INSERT INTO MATCH_REQUEST VALUES (402, 202, 302, 'Liver', TO_DATE('2025-12-03','YYYY-MM-DD'), 2, 'PENDING')
+Error at Command Line : 22 Column : 13
+Error report -
+SQL Error: ORA-00913: too many values
+
+https://docs.oracle.com/error-help/db/ora-00913/00913. 00000 -  "too many values"
+*Cause:    The SQL statement requires two sets of values equal in
+           number. This error occurs when the second set contains more
+           items than the first set. For example, the subquery in a WHERE
+           or HAVING clause may return too many columns, or a VALUES or
+           SELECT clause may return more columns than are listed in the
+           INSERT.
+*Action:   Check the number of items in each set and change the
+           SQL statement to make them equal.
+
+More Details :
+https://docs.oracle.com/error-help/db/ora-00913/
+
+Error starting at line : 25 in command -
+INSERT INTO MATCH_RESULT VALUES (501, 401, 301, 95.5, TO_DATE('2025-12-04','YYYY-MM-DD'), 'MATCHED')
+Error report -
+ORA-00001: unique constraint (SOITOS_ADMIN.SYS_C008241) violated
+
+https://docs.oracle.com/error-help/db/ora-00001/
+
+More Details :
+https://docs.oracle.com/error-help/db/ora-00001/
+
+Error starting at line : 26 in command -
+INSERT INTO MATCH_RESULT VALUES (502, 402, 302, 89.0, TO_DATE('2025-12-04','YYYY-MM-DD'), 'MATCHED')
+Error report -
+ORA-00001: unique constraint (SOITOS_ADMIN.SYS_C008241) violated
+
+https://docs.oracle.com/error-help/db/ora-00001/
+
+More Details :
+https://docs.oracle.com/error-help/db/ora-00001/
+
+Error starting at line : 29 in command -
+INSERT INTO TRANSPLANT VALUES (601, 501, TO_DATE('2025-12-05','YYYY-MM-DD'), 'Dr. Jean Bosco', 'SUCCESSFUL')
+Error report -
+ORA-00001: unique constraint (SOITOS_ADMIN.SYS_C008244) violated
+
+https://docs.oracle.com/error-help/db/ora-00001/
+
+More Details :
+https://docs.oracle.com/error-help/db/ora-00001/
+
+Error starting at line : 30 in command -
+INSERT INTO TRANSPLANT VALUES (602, 502, TO_DATE('2025-12-05','YYYY-MM-DD'), 'Dr. Aline Uwimana', 'SUCCESSFUL')
+Error report -
+ORA-00001: unique constraint (SOITOS_ADMIN.SYS_C008244) violated
+
+https://docs.oracle.com/error-help/db/ora-00001/
+
+More Details :
+https://docs.oracle.com/error-help/db/ora-00001/
+
+Commit complete.
+
+
+Error starting at line : 5 in command -
+INSERT INTO HOSPITAL VALUES (1, 'Kigali University Hospital', 'Kigali', 'Rwanda', 'Level 3')
+Error report -
+ORA-00001: unique constraint (SOITOS_ADMIN.SYS_C008221) violated
+
+https://docs.oracle.com/error-help/db/ora-00001/
+
+More Details :
+https://docs.oracle.com/error-help/db/ora-00001/
+
+Error starting at line : 6 in command -
+INSERT INTO HOSPITAL VALUES (2, 'Butare Referral Hospital', 'Huye', 'Rwanda', 'Level 2')
+Error report -
+ORA-00001: unique constraint (SOITOS_ADMIN.SYS_C008221) violated
+
+https://docs.oracle.com/error-help/db/ora-00001/
+
+More Details :
+https://docs.oracle.com/error-help/db/ora-00001/
+
+Error starting at line : 9 in command -
+INSERT INTO DONOR VALUES (101, 'Alice', 'Mukamana', TO_DATE('1990-05-12','YYYY-MM-DD'), 'F', 'O+', '+', '0788123456', 'ACTIVE', 1)
+Error report -
+ORA-00001: unique constraint (SOITOS_ADMIN.SYS_C008227) violated
+
+https://docs.oracle.com/error-help/db/ora-00001/
+
+More Details :
+https://docs.oracle.com/error-help/db/ora-00001/
+
+Error starting at line : 10 in command -
+INSERT INTO DONOR VALUES (102, 'John', 'Nkurunziza', TO_DATE('1985-03-22','YYYY-MM-DD'), 'M', 'A-', '-', '0788567890', 'ACTIVE', 2)
+Error report -
+ORA-00001: unique constraint (SOITOS_ADMIN.SYS_C008227) violated
+
+https://docs.oracle.com/error-help/db/ora-00001/
+
+More Details :
+https://docs.oracle.com/error-help/db/ora-00001/
+
+Error starting at line : 13 in command -
+INSERT INTO RECIPIENT VALUES (201, 'Eric', 'Mugisha', TO_DATE('2000-07-15','YYYY-MM-DD'), 'M', 'O+', '+', 'Kidney failure', 3, 'ACTIVE_WAITING', 1)
+Error report -
+ORA-00001: unique constraint (SOITOS_ADMIN.SYS_C008250) violated
+
+https://docs.oracle.com/error-help/db/ora-00001/
+
+More Details :
+https://docs.oracle.com/error-help/db/ora-00001/
+
+Error starting at line : 14 in command -
+INSERT INTO RECIPIENT VALUES (202, 'Claudine', 'Uwase', TO_DATE('1995-11-30','YYYY-MM-DD'), 'F', 'A-', '-', 'Liver cirrhosis', 2, 'ACTIVE_WAITING', 2)
+Error report -
+ORA-00001: unique constraint (SOITOS_ADMIN.SYS_C008250) violated
+
+https://docs.oracle.com/error-help/db/ora-00001/
+
+More Details :
+https://docs.oracle.com/error-help/db/ora-00001/
+
+Error starting at line : 17 in command -
+INSERT INTO ORGAN VALUES (301, 'Kidney', 101, TO_DATE('2025-12-01','YYYY-MM-DD'), 'AVAILABLE')
+Error report -
+ORA-00001: unique constraint (SOITOS_ADMIN.SYS_C008237) violated
+
+https://docs.oracle.com/error-help/db/ora-00001/
+
+More Details :
+https://docs.oracle.com/error-help/db/ora-00001/
+
+Error starting at line : 18 in command -
+INSERT INTO ORGAN VALUES (302, 'Liver', 102, TO_DATE('2025-12-02','YYYY-MM-DD'), 'AVAILABLE')
+Error report -
+ORA-00001: unique constraint (SOITOS_ADMIN.SYS_C008237) violated
+
+https://docs.oracle.com/error-help/db/ora-00001/
+
+More Details :
+https://docs.oracle.com/error-help/db/ora-00001/
+
+Error starting at line : 21 in command -
+INSERT INTO MATCH_REQUEST VALUES (401, 201, 301, 'Kidney', TO_DATE('2025-12-03','YYYY-MM-DD'), 3, 'PENDING')
+Error at Command Line : 21 Column : 13
+Error report -
+SQL Error: ORA-00913: too many values
+
+https://docs.oracle.com/error-help/db/ora-00913/00913. 00000 -  "too many values"
+*Cause:    The SQL statement requires two sets of values equal in
+           number. This error occurs when the second set contains more
+           items than the first set. For example, the subquery in a WHERE
+           or HAVING clause may return too many columns, or a VALUES or
+           SELECT clause may return more columns than are listed in the
+           INSERT.
+*Action:   Check the number of items in each set and change the
+           SQL statement to make them equal.
+
+More Details :
+https://docs.oracle.com/error-help/db/ora-00913/
+
+Error starting at line : 22 in command -
+INSERT INTO MATCH_REQUEST VALUES (402, 202, 302, 'Liver', TO_DATE('2025-12-03','YYYY-MM-DD'), 2, 'PENDING')
+Error at Command Line : 22 Column : 13
+Error report -
+SQL Error: ORA-00913: too many values
+
+https://docs.oracle.com/error-help/db/ora-00913/00913. 00000 -  "too many values"
+*Cause:    The SQL statement requires two sets of values equal in
+           number. This error occurs when the second set contains more
+           items than the first set. For example, the subquery in a WHERE
+           or HAVING clause may return too many columns, or a VALUES or
+           SELECT clause may return more columns than are listed in the
+           INSERT.
+*Action:   Check the number of items in each set and change the
+           SQL statement to make them equal.
+
+More Details :
+https://docs.oracle.com/error-help/db/ora-00913/
+
+Error starting at line : 25 in command -
+INSERT INTO MATCH_RESULT VALUES (501, 401, 301, 95.5, TO_DATE('2025-12-04','YYYY-MM-DD'), 'MATCHED')
+Error report -
+ORA-00001: unique constraint (SOITOS_ADMIN.SYS_C008241) violated
+
+https://docs.oracle.com/error-help/db/ora-00001/
+
+More Details :
+https://docs.oracle.com/error-help/db/ora-00001/
+
+Error starting at line : 26 in command -
+INSERT INTO MATCH_RESULT VALUES (502, 402, 302, 89.0, TO_DATE('2025-12-04','YYYY-MM-DD'), 'MATCHED')
+Error report -
+ORA-00001: unique constraint (SOITOS_ADMIN.SYS_C008241) violated
+
+https://docs.oracle.com/error-help/db/ora-00001/
+
+More Details :
+https://docs.oracle.com/error-help/db/ora-00001/
+
+Error starting at line : 29 in command -
+INSERT INTO TRANSPLANT VALUES (601, 501, TO_DATE('2025-12-05','YYYY-MM-DD'), 'Dr. Jean Bosco', 'SUCCESSFUL')
+Error report -
+ORA-00001: unique constraint (SOITOS_ADMIN.SYS_C008244) violated
+
+https://docs.oracle.com/error-help/db/ora-00001/
+
+More Details :
+https://docs.oracle.com/error-help/db/ora-00001/
+
+Error starting at line : 30 in command -
+INSERT INTO TRANSPLANT VALUES (602, 502, TO_DATE('2025-12-05','YYYY-MM-DD'), 'Dr. Aline Uwimana', 'SUCCESSFUL')
+Error report -
+ORA-00001: unique constraint (SOITOS_ADMIN.SYS_C008244) violated
+
+https://docs.oracle.com/error-help/db/ora-00001/
+
+More Details :
+https://docs.oracle.com/error-help/db/ora-00001/
+
+Commit complete.
+
+
+1 row inserted.
+
+
+Commit complete.
+
